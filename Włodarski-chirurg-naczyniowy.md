@@ -25,7 +25,7 @@ Osobiście: Można także odwiedzić gabinet dr. Włodarskiego osobiście, aby u
 Podsumowanie
 Chirurgia naczyniowa to specjalizacja medyczna zajmująca się leczeniem chorób naczyń krwionośnych. Dr. Włodarski jest specjalistą w tej dziedzinie, oferującym konsultacje, diagnostykę oraz interwencje chirurgiczne w przypadkach chorób naczyniowych. Jeśli potrzebujesz pomocy w zakresie problemów naczyniowych, warto skontaktować się z gabinetem dr. Włodarskiego, aby umówić wizytę i uzyskać profesjonalną opiekę medyczną.
 
-
+[chirurg naczyniowy włodarski ](https://darmedicus.pl/lekarze-specjalisci-warszawa/prof-dr-hab-n-med-piotr-rzepecki/)
 
 
 
