@@ -19,7 +19,7 @@ Firma AGA może dostarczyć również meble hotelowe, takie jak łóżka, szafy,
 [kosmetyki hotelowe ](https://agaservice.com.pl/kosmetyki-hotelowe/)
 AGA oferuje wysokiej jakości kosmetyki hotelowe, spełniające oczekiwania najbardziej wymagających gości hotelowych. W tym mydła hotelowe, szampony i balsamy oraz inne artykuły do pielęgnacji osobistej dla gości.
 
-## Podsumowanie
+## Podsumowanie [wszystko do hoteli](https://agaservice.com.pl/)
 AGA Galanteria Hotelowa to renomowany dostawca wszystkiego, czego potrzebują hotele do komfortowego i eleganckiego wyposażenia swoich pomieszczeń. Dzięki szerokiej gamie produktów, wysokiej jakości materiałom oraz profesjonalnej obsłudze, firma AGA jest idealnym partnerem dla hoteli, zapewniając kompleksowe rozwiązania wyposażenia hotelowego, które spełnią oczekiwania zarówno gości, jak i personelu.
 
 
